@@ -80,7 +80,7 @@ jobs:
         --output-file coverage.info
 
     - name: Upload coverage report to Codecov
-      uses: codecov/codecov-action@v6
+      uses: codecov/codecov-action@v7
       if: runner.os == 'Linux'
       with:
         files: coverage.info
